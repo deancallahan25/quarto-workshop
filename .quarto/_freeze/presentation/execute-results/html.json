@@ -1,0 +1,12 @@
+{
+  "hash": "d35de2522e537c55910eb477d08f2505",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"quarto-workshop\"\nauthor: \"your name\"\ndate: today\nformat: html\n---\n\n# Heading 1\n\n## Heading 2\n\n<!-- This creates a comment -->\n- Bullet 1\n- Bullet 2\n\n1. Item 1\n2. Item 2\n\n::: {#c5ea7c2e .cell execution_count=1}\n``` {.python .cell-code}\nprint(\"Hello world in Quarto!\")\n\nimport matplotlib.pyplot as plt\n\ndays = [\"Mon\", \"Tue\", \"Wed\", \"Thu\", \"Fri\"]\ntemperature = [16, 18, 17, 21, 20]\n\nplt.plot(days, temperature, marker=\"o\")\nplt.xlabel(\"Day\")\nplt.ylabel(\"Temperature (°C)\")\nplt.title(\"Daily Temperature\")\nplt.show()\n```\n\n::: {.cell-output .cell-output-stdout}\n```\nHello world in Quarto!\n```\n:::\n\n::: {.cell-output .cell-output-display}\n![](presentation_files/figure-html/cell-2-output-2.png){width=585 height=451}\n:::\n:::\n\n\n",
+    "supporting": [
+      "presentation_files/figure-html"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

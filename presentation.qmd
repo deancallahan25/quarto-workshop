@@ -1,0 +1,33 @@
+---
+title: "quarto-workshop"
+author: "your name"
+date: today
+format: html
+---
+
+# Heading 1
+
+## Heading 2
+
+<!-- This creates a comment -->
+- Bullet 1
+- Bullet 2
+
+1. Item 1
+2. Item 2
+
+
+```{python}
+print("Hello world in Quarto!")
+
+import matplotlib.pyplot as plt
+
+days = ["Mon", "Tue", "Wed", "Thu", "Fri"]
+temperature = [16, 18, 17, 21, 20]
+
+plt.plot(days, temperature, marker="o")
+plt.xlabel("Day")
+plt.ylabel("Temperature (°C)")
+plt.title("Daily Temperature")
+plt.show()
+```

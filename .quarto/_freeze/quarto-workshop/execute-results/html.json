@@ -1,0 +1,12 @@
+{
+  "hash": "d158be4e20b8e385169b14beec0e61c3",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"quarto-workshop\"\nauthor: \"your name\"\ndate: today\nformat: html\nexecute:\n    echo: false\n---\n\n# Heading 1\n\n## Heading 2\n\n<!-- This creates a comment -->\n- Bullet 1\n- Bullet 2\n\n1. Item 1\n2. Item 2\n\n#| echo: false\n\n::: {#5ab57993 .cell execution_count=1}\n\n::: {.cell-output .cell-output-stdout}\n```\nHello world in Quarto!\n```\n:::\n\n::: {.cell-output .cell-output-display}\n![](quarto-workshop_files/figure-html/cell-2-output-2.png){width=585 height=451}\n:::\n:::\n\n\n",
+    "supporting": [
+      "quarto-workshop_files/figure-html"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "---\n",
+        "title: \"quarto-workshop\"\n",
+        "author: \"your name\"\n",
+        "date: today\n",
+        "format: html\n",
+        "execute:\n",
+        "    echo: false\n",
+        "---\n",
+        "\n",
+        "# Heading 1\n",
+        "\n",
+        "## Heading 2\n",
+        "\n",
+        "<!-- This creates a comment -->\n",
+        "- Bullet 1\n",
+        "- Bullet 2\n",
+        "\n",
+        "1. Item 1\n",
+        "2. Item 2\n",
+        "\n",
+        "#| echo: false"
+      ],
+      "id": "13b110f6"
+    },
+    {
+      "cell_type": "code",
+      "metadata": {},
+      "source": [
+        "print(\"Hello world in Quarto!\")\n",
+        "\n",
+        "import matplotlib.pyplot as plt\n",
+        "\n",
+        "days = [\"Mon\", \"Tue\", \"Wed\", \"Thu\", \"Fri\"]\n",
+        "temperature = [16, 18, 17, 21, 20]\n",
+        "\n",
+        "plt.plot(days, temperature, marker=\"o\")\n",
+        "plt.xlabel(\"Day\")\n",
+        "plt.ylabel(\"Temperature (°C)\")\n",
+        "plt.title(\"Daily Temperature\")\n",
+        "plt.show()"
+      ],
+      "id": "c793cb7a",
+      "execution_count": null,
+      "outputs": []
+    }
+  ],
+  "metadata": {
+    "kernelspec": {
+      "name": "hdc-env",
+      "language": "python",
+      "display_name": "Python (HDC)",
+      "path": "/Users/deancallahan/Library/Jupyter/kernels/hdc-env"
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 5
+}
