@@ -1,33 +1,259 @@
 ---
-title: "quarto-workshop"
-author: "your name"
+title: "Quarto Workshop"
+subtitle: "Data Science Club"
+author: "Presented By: Dean Callahan"
+date: today
+format:
+  pptx:
+    slide-level: 2
+execute:
+  echo: false
+---
+
+## What Is Quarto?
+
+- An open-source publishing system for technical and data-science content
+- Write in Markdown with executable code when useful
+- Render the same source into formats such as HTML, PDF, Word, and PowerPoint
+
+## Why Use Quarto?
+
+- Include executable code and generated results
+- Keep analysis and explanation together
+- Improve your project reproducibility 
+- Re-render after updating data, code, or text into different formats
+- Hide implementation code when readers only need the results
+
+## What We Will Create
+
+- A page with text, code, and visuals
+- Additional exports to PDF, Word, and PowerPoint
+- A public website hosted with GitHub Pages
+
+## What We Will Use
+
+- Visual Studio Code (VS Code)
+- Quarto
+- Python
+- The Quarto VS Code extension
+- GitHub
+
+## Install Quarto: Get Started
+
+1. Open [quarto.org](https://quarto.org).
+2. Choose **Get Started**.
+3. Find the installer for your operating system.
+
+![Quarto Website](images/1_image.png){width=100%}
+
+## Install Quarto: Choose Your Operating System
+
+- Select macOS, Windows, or Linux as appropriate.
+- Download the current Quarto installer for that platform.
+
+![Quarto Download](images/2_image.png){width=100%}
+
+## Install VS Code
+
+- Visit https://code.visualstudio.com/download
+- Choose the installer for your operating system.
+- Install and open VS Code.
+
+![VS Code Installation](images/9_image.png){width=100%}
+
+## Install Python
+
+- Download Python from [python.org](https://www.python.org/downloads/).
+![Python](images/python){width=100%}
+
+## {background-image="images/3_image.png"}
+
+## {background-image="images/4_image.png"}
+
+## {background-image="images/5_image.png"}
+
+## {background-image="images/6_image.png"}
+
+## {background-image="images/7_image.png"}
+
+## {background-image="images/8_image.png"}
+
+## {background-image="images/github_desktop.png"}
+
+## {background-image="images/vscode.png"}
+
+
+## Install the Quarto Extension in VS Code
+
+1. Open the Extensions view in VS Code.
+2. Search for **Quarto**.
+3. Install the extension published by Quarto.
+
+![Quarto Extension](images/11_image.png){width=100%}
+
+## Create a New Quarto Document
+
+- Create a file ending in `.qmd` in the workshop folder.
+
+![QMD File](images/blank.png){width=100%}
+
+
+## Set Up the Document
+
+Quarto documents use YAML metadata between lines containing three dashes.
+
+```yaml
+---
+title: "My Quarto Page"
+author: "Your Name"
 date: today
 format: html
 ---
+```
+## Customize Your Document
+- The YAML block sets document metadata and output format.
+- The rest of the file contains Markdown and optional code cells.
 
+```md
 # Heading 1
-
 ## Heading 2
+- Item 1
+- Item 2
+Regular text 
+**Bold text**
+***Italic text***
+```
 
-<!-- This creates a comment -->
-- Bullet 1
-- Bullet 2
+## Preview the Document
 
-1. Item 1
-2. Item 2
+- Save the `.qmd` file.
+- Start a Quarto preview using the VS Code Quarto controls.
+(Cmd + Shift + K shortcut on Mac, Ctrl + Shift +K shortcut on Windows)
+
+## {background-image="images/preview.png"}
+ 
+## {background-image="images/preview_2.png"}
 
 
-```{python}
+## Compare Source and Preview
+
+- The `.qmd` source is on one side; the rendered document is on the other.
+- Markdown headings, paragraphs, lists, and code cells become formatted output.
+- Change a heading and save to see the preview update.
+
+
+## Code Showcase: Quarto Code Cells
+
+- Quarto can execute code in supported languages, including Python and R.
+- A code cell begins with a language label such as `{python}` or `{r}`.
+
+
+## Python Plot: Code Cell
+
+```{{python}}
+# Python code goes here
 print("Hello world in Quarto!")
+```
 
+
+## Code Setup: Install Python Packages
+
+Install Jupyter and Matplotlib from the VS Code terminal before running the plotting example.
+
+```bash
+# macOS
+python3 -m pip install jupyter matplotlib
+
+# Windows
+py -m pip install jupyter matplotlib
+```
+
+- Jupyter provides the Python execution engine used by Quarto.
+- Matplotlib creates the example chart.
+
+## Graph Code
+```{{python}}
+#| echo: false
 import matplotlib.pyplot as plt
-
 days = ["Mon", "Tue", "Wed", "Thu", "Fri"]
 temperature = [16, 18, 17, 21, 20]
-
 plt.plot(days, temperature, marker="o")
 plt.xlabel("Day")
 plt.ylabel("Temperature (°C)")
 plt.title("Daily Temperature")
 plt.show()
 ```
+## {background-image="images/code_v2.png"}
+
+
+## {background-image="images/outputs_2.png"}
+
+## View the HTML Output in a Browser
+
+- Render the document to HTML.
+- Open the generated `.html` file in a browser (copy the link) or use Quarto Preview.
+
+![Webpage Format](images/html.png){width=100%}
+
+## Publish the Website with GitHub Pages
+
+1. Commit and push the project to the GitHub repository.
+3. From the project terminal in VS Code, run this command
+
+```bash
+quarto publish gh-pages quarto-workshop.qmd
+
+```
+3. Wait for GitHub Pages to finish deploying, then open the published URL.
+
+
+## Export to Word
+
+- Set `format: docx` in the document YAML or render with the Word format.
+- Use Word output for an editable report or handout.
+
+## {background-image="images/docx.png"}
+
+
+## Export to PDF
+
+- Set `format: pdf` or render the document to PDF.
+- PDF rendering may require a additional installation.
+- quarto install tinytext
+
+## {background-image="images/pdf.png"}
+
+
+## Export to PowerPoint
+
+- Set `format: pptx` in the YAML header.
+- Use level-two headings (`##`) to start slides.
+- Use Markdown for text, lists, links, and images.
+
+## Try Out Slides: Write the Source
+
+- Add a slide heading with `##`.
+- Add a sentence and a short bulleted list.
+- Save and render the presentation.
+
+## {background-image="images/slide_1.png"}
+
+## {background-image="images/slide_2.png"}
+
+## {background-image="images/cols.png"}
+
+## Conclusion
+
+:::: {.columns}
+
+::: {.column width="50%"}
+- Did you guess this slideshow was made entirely using Quarto?
+- Publish updates by committing and pushing changes, then deploying the site again
+
+:::
+
+::: {.column width="50%"}
+![A description of the image](images/images.jpeg){width=100%}
+:::
+
+::::
